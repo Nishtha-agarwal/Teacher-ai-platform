@@ -905,6 +905,8 @@ Teacher AI Platform — AI-powered educational document intelligence and Teacher
 
 ---
 
+Deploy Link: https://teacher-ai-platform-1.onrender.com/
+
 # ⭐ Project Goal
 
 The goal of the Teacher AI Platform is to demonstrate how modern AI engineering techniques can be combined with a modular backend architecture to transform unstructured educational content into useful, structured, classroom-ready knowledge.
